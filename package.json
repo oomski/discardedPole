@@ -1,5 +1,5 @@
 {
-  "homepage": "https://oomski.github.io/threejs-discardedPole",
+  "homepage": "https://oomski.github.io/discardedPole",
   "dependencies": {
     "three": "^0.184.0",
     "vite": "^8.0.16"
